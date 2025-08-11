@@ -1,0 +1,7 @@
+servers:
+ - http://CMHK-LMMP-DI-trcll7wft4xv.aillmp.cmft.com
+
+health:
+  interval: 10
+  failure: 5
+  endpoint: /health
